@@ -1,5 +1,7 @@
 # Voxie
 
+![Illustration of Voxie listening during voice chat](docs/images/voxie-readme.png)
+
 Voxie brings hands-free voice chat to Bionic for macOS.
 
 ## Install
